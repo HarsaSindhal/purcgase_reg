@@ -1,0 +1,21 @@
+managed implementation in class zbp_cds_pur_rndof_gl unique;
+strict ( 2 );
+
+define behavior for zcds_pur_rndof_gl //alias <alias_name>
+persistent table ztb_pur_rndof_gl
+lock master
+authorization master ( instance )
+//etag master <field_name>
+{
+  create ( authorization : global );
+  update;
+  delete;
+//  field ( readonly ) SerNo;
+
+  mapping for ztb_pur_rndof_gl
+  {
+	SerNo = ser_no;
+	RndofGl = rndof_gl;
+	GlDes = gl_des;
+  }
+}

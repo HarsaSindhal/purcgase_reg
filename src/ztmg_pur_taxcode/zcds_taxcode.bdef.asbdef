@@ -1,0 +1,20 @@
+managed implementation in class zbp_cds_taxcode unique;
+strict ( 2 );
+
+define behavior for ZCDS_TAXCODE //alias <alias_name>
+persistent table ztab_taxcode
+lock master
+authorization master ( instance )
+//etag master <field_name>
+{
+  create ( authorization : global );
+  update;
+  delete;
+//  field ( readonly ) Taxcode, TaxcodeType;
+mapping for ztab_taxcode
+  {
+    Taxcode = taxcode;
+    TaxcodeType = taxcode_type;
+    ser_no = ser_no;
+  }
+}

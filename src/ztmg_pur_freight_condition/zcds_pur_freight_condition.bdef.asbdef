@@ -1,0 +1,21 @@
+managed implementation in class zbp_cds_pur_freight_condition unique;
+strict ( 2 );
+
+define behavior for zcds_pur_freight_condition //alias <alias_name>
+persistent table ztmg_pur_freight
+lock master
+authorization master ( instance )
+//etag master <field_name>
+{
+  create ( authorization : global );
+  update;
+  delete;
+//  field ( readonly ) SerNo;
+
+  mapping for ztmg_pur_freight
+    {
+      SerNo         = ser_no;
+      ConditionType = condition_type;
+      ConditionTypeDes = condition_description;
+    }
+}

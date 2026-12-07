@@ -1,0 +1,10 @@
+@EndUserText.label: 'Service Definition for Pur Reg TMGs'
+define service ZSER_DEFI_PUR_REG_TMG {
+  expose zcds_pur_doc_type;
+  expose zcds_pur_gst_gl;
+  expose zcds_pur_rndof_gl;
+  expose zcds_pur_tds_gl;
+  expose zcds_pur_freight_condition;
+  expose ZCDS_PUR_TCS_GL;
+  expose ZCDS_TAXCODE;
+}

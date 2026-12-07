@@ -1,0 +1,9 @@
+CLASS zbp_cds_taxcode DEFINITION PUBLIC ABSTRACT FINAL FOR BEHAVIOR OF zcds_taxcode.
+protected section.
+private section.
+ENDCLASS.
+
+
+
+CLASS ZBP_CDS_TAXCODE IMPLEMENTATION.
+ENDCLASS.

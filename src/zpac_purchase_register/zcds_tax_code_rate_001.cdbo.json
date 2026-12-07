@@ -1,0 +1,50 @@
+{
+  "formatVersion": "1",
+  "header": {
+    "description": "ZCDS_TAX_CODE_RATE_001",
+    "originalLanguage": "en",
+    "abapLanguageVersion": "cloudDevelopment"
+  },
+  "generalInformation": {
+    "objectType": "DDLS",
+    "objectName": "ZCDS_TAX_CODE_RATE_001"
+  },
+  "fields": [
+    {
+      "name": "TAXCODE",
+      "nature": "general"
+    },
+    {
+      "name": "CONDITIONRATERATIO",
+      "nature": "general"
+    },
+    {
+      "name": "ND_CONDITIONRATERATIO",
+      "nature": "general"
+    },
+    {
+      "name": "CGST_RATE",
+      "nature": "general"
+    },
+    {
+      "name": "IGST_RATE",
+      "nature": "general"
+    },
+    {
+      "name": "ND_CGST_RATE",
+      "nature": "general"
+    },
+    {
+      "name": "ND_IGST_RATE",
+      "nature": "general"
+    },
+    {
+      "name": "ACCOUNTKEYFORGLACCOUNT",
+      "nature": "general"
+    },
+    {
+      "name": "VATCONDITIONTYPE",
+      "nature": "general"
+    }
+  ]
+}
